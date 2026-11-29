@@ -1,0 +1,2 @@
+window.ALL_CRATES = [{"c":"android_activity"},{"c":"android_bindings"},{"c":"android_properties"},{"c":"bitflags"},{"c":"bytes"},{"c":"cesu8"},{"c":"cfg_if"},{"c":"combine"},{"c":"jaffi_support"},{"c":"jni"},{"c":"jni_sys"},{"c":"libc"},{"c":"log"},{"c":"memchr"},{"c":"ndk"},{"c":"ndk_context"},{"c":"ndk_sys"},{"c":"num_enum"},{"c":"thiserror"}];
+//{"start":21,"fragment_lengths":[24,25,27,17,14,14,15,16,22,12,16,13,12,15,12,20,16,17,18]}
